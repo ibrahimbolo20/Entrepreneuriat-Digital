@@ -66,3 +66,4 @@ npm run dev
 ```sql
 UPDATE users SET role = 'admin' WHERE email = 'votre@email.com';
 ```
+"# Entrepreneuriat-Digital"  
